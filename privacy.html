@@ -31,11 +31,11 @@
     <li>Basket+ <strong>nie ma konta ani logowania</strong> (także przez Apple). Aplikacja działa bez zakładania konta.</li>
     <li>Dane aplikacji są przechowywane na Twoim urządzeniu, a jeśli jesteś zalogowany(-a) do iCloud — także w <strong>Twoim</strong> koncie iCloud (CloudKit), zarządzanym przez Apple. Wspólne listy widzą osoby, które do nich zaprosisz.</li>
     <li>W wersji <strong>Plus</strong> aplikacja nie zawiera reklam. W wersji <strong>Free</strong> na iPhonie i iPadzie wyświetla reklamy Google AdMob — za Twoją zgodą w EOG, Wielkiej Brytanii i Szwajcarii; możesz też zobaczyć systemową prośbę o zgodę na śledzenie (ATT). Sposób doboru reklam opisuje punkt 12.</li>
-    <li>Twórca przetwarza Twoje dane osobowe jako administrator tylko wtedy, gdy sam(a) się z nim skontaktujesz albo bierzesz udział w testach TestFlight (punkty 14 i 15), oraz w ograniczonym zakresie przy odwiedzaniu tej strony (punkt 23).</li>
+    <li>Twórca przetwarza dane związane z kontaktem i testami (punkty 14 i 15), odwiedzinami strony (punkt 23) oraz opcjonalnym udostępnianiem przez link na iPhone’a i Androida (punkt 25).</li>
   </ul>
 
   <h2>2. Administrator danych i kontakt</h2>
-  <p>Administratorem danych osobowych w zakresie opisanym w punktach 14, 15 i 23 jest
+  <p>Administratorem danych osobowych w zakresie opisanym w punktach 14, 15, 23 i 25 jest
   <strong>Jacek Wodecki</strong>, twórca aplikacji Basket+ (dalej „twórca”).
   Kontakt we wszystkich sprawach dotyczących prywatności:
   <a href="mailto:hello@basketplus.app">hello@basketplus.app</a>.</p>
@@ -46,7 +46,7 @@
 
   <h2>3. Kto odpowiada za jakie dane</h2>
   <ul>
-    <li><strong>Twórca</strong> — wyłącznie korespondencja i dane z testów TestFlight (punkty 14 i 15) oraz dane z odwiedzin tej strony (punkt 23).</li>
+    <li><strong>Twórca</strong> — korespondencja, testy TestFlight, odwiedziny strony i obsługa wspólnych list między platformami (punkty 14, 15, 23 i 25).</li>
     <li><strong>Apple</strong> — iCloud/CloudKit (synchronizacja i udostępnianie), App Store i zakup Basket+ Plus (StoreKit), TestFlight oraz systemowe rozpoznawanie mowy, na zasadach własnych dokumentów Apple. Twórca nie ma dostępu do prywatnej bazy CloudKit Twojego konta.</li>
     <li><strong>Google</strong> — reklamy w wersji Free (Google Mobile Ads SDK/AdMob oraz formularz zgody Google UMP); Google działa jako niezależny administrator danych reklamowych (punkt 12).</li>
     <li><strong>Osoby, z którymi udostępniasz listy lub wydarzenia</strong> — widzą dane, które udostępniasz (punkt 5).</li>
@@ -405,7 +405,7 @@
   </ul>
 
   <h2 id="android">24. Basket+ na Androida</h2>
-  <p>Aplikacja na Androida nie ma konta ani logowania. Twórca nie prowadzi dla niej serwera i nie ma dostępu do Twoich list, paragonów ani zdjęć. Ta wersja nie ma wspólnych list, rozmów ani synchronizacji z iPhonem.</p>
+  <p>Aplikacja na Androida nie ma konta ani logowania. Twórca nie prowadzi dla niej serwera i nie ma dostępu do Twoich list, paragonów ani zdjęć. W wersjach wyposażonych w udostępnianie przez link można edytować wspólną listę z innym telefonem (punkt 25).</p>
   <ul>
     <li><strong>Przypomnienia o zakupach:</strong> jeśli ustawisz przypomnienie dla listy, telefon zapisze termin i wyświetli nazwę listy w powiadomieniu zgodnie z ustawieniami Androida. Możesz usunąć przypomnienie z menu listy.</li>
     <li><strong>Dane na urządzeniu:</strong> listy, produkty, kategorie, wydarzenia i wpisane uczestnictwo, paragony, rozliczenia i ustawienia są zapisane w telefonie. Odinstalowanie aplikacji usuwa je. Jeśli masz włączoną kopię zapasową Androida, system może zapisać dane aplikacji na Twoim koncie Google.</li>
@@ -416,6 +416,11 @@
     <li><strong>Zakupy i ocena:</strong> subskrypcję oraz okno oceny aplikacji obsługuje Google Play na własnych zasadach. Aplikacja odczytuje tylko, czy masz aktywne Plus.</li>
     <li><strong>Testy i statystyki Google Play:</strong> jeśli jesteś testerem, twórca wpisuje adres e-mail Twojego konta Google na listę testerów i może przeczytać Twoje uwagi. Google Play pokazuje twórcy także zbiorcze dane o awariach od osób, które zgodziły się w Androidzie na udostępnianie diagnostyki. Podstawą jest prawnie uzasadniony interes twórcy: testowanie i naprawa aplikacji (art. 6 ust. 1 lit. f RODO). Z testów możesz wypisać się w każdej chwili, a adres usuniemy z listy na Twoją prośbę i najpóźniej po zakończeniu testów. Twoje prawa opisuje punkt 19.</li>
   </ul>
+
+  <h2 id="link-pl">25. Wspólne listy przez link (iPhone i Android)</h2>
+  <p>W wersji obsługującej tę funkcję możesz utworzyć wspólną listę lub dołączyć z zaproszenia. Każdy, kto ma pełny link, może odczytywać i zmieniać listę oraz przekazać zaproszenie dalej. Telefon szyfruje nazwę listy, nazwy produktów, ilości i odhaczenia przed wysyłką. Klucz odczytu jest częścią zaproszenia. Zachowaj je dla uczestników listy.</p>
+  <p>Aby dostarczać zmiany na Twoje żądanie, Cloudflare przetwarza zaszyfrowane zmiany oraz identyfikatory list i operacji, kolejność i czas aktywności. Usługa obsługuje adres IP podczas połączenia. Po włączeniu powiadomień przechowuje także identyfikator instalacji oraz token dostarczenia. Apple (APNs) lub Google (Firebase Cloud Messaging) otrzymuje token i identyfikator listy potrzebne do dostarczenia powiadomienia. Nazwy list i produktów nie są umieszczane w jego treści.</p>
+  <p>Dane służą realizacji wybranej przez Ciebie usługi wspólnej listy. Z bazy synchronizacji usuwamy listę, historię zmian i powiązane tokeny po usunięciu wspólnej listy lub po 365 dniach braku aktywności, podczas okresowego czyszczenia. Inne osoby mogą zachować pobrane kopie. Możesz wyłączyć powiadomienia w ustawieniach telefonu. W sprawie danych skontaktuj się z <a href="mailto:hello@basketplus.app">hello@basketplus.app</a>; do zgłoszenia nie dołączaj pełnego linku z kluczem.</p>
 
   <hr>
 
@@ -436,11 +441,11 @@
     <li>Basket+ <strong>has no account or sign-in</strong> (including Sign in with Apple). The app works without creating an account.</li>
     <li>App data is stored on your device and, if you are signed in to iCloud, also in <strong>your</strong> iCloud account (CloudKit), operated by Apple. Shared lists are visible to the people you invite.</li>
     <li>The <strong>Plus</strong> tier contains no ads. The <strong>Free</strong> tier on iPhone and iPad shows Google AdMob ads — with your consent in the EEA, UK and Switzerland; you may also see the system App Tracking Transparency (ATT) prompt. Section 12 explains how ads are selected.</li>
-    <li>The developer processes your personal data as a controller only when you contact the developer or take part in TestFlight testing (sections 14 and 15), and to a limited extent when you visit this website (section 23).</li>
+    <li>The developer processes data for correspondence and testing (sections 14 and 15), website visits (section 23) and optional sharing by link between iPhone and Android (section 25).</li>
   </ul>
 
   <h2>2. Data controller and contact</h2>
-  <p>The controller of personal data described in sections 14, 15 and 23 is
+  <p>The controller of personal data described in sections 14, 15, 23 and 25 is
   <strong>Jacek Wodecki</strong>, the developer of Basket+ (the “developer”).
   Contact for all privacy matters:
   <a href="mailto:hello@basketplus.app">hello@basketplus.app</a>.</p>
@@ -451,7 +456,7 @@
 
   <h2>3. Who is responsible for which data</h2>
   <ul>
-    <li><strong>The developer</strong> — only correspondence and TestFlight test data (sections 14 and 15) and website visit data (section 23).</li>
+    <li><strong>The developer</strong> — correspondence, TestFlight testing, website visits and operation of cross-platform lists (sections 14, 15, 23 and 25).</li>
     <li><strong>Apple</strong> — iCloud/CloudKit (sync and sharing), the App Store and the Basket+ Plus purchase (StoreKit), TestFlight and system speech recognition, under Apple's own terms. The developer has no access to the private CloudKit database of your account.</li>
     <li><strong>Google</strong> — ads in the Free tier (Google Mobile Ads SDK/AdMob and the Google UMP consent form); Google acts as an independent controller of ad data (section 12).</li>
     <li><strong>People you share lists or events with</strong> — they see the data you share (section 5).</li>
@@ -742,7 +747,7 @@
   </ul>
 
   <h2 id="android-en">24. Basket+ for Android</h2>
-  <p>The Android app has no account or sign-in. The developer runs no server for it and has no access to your lists, receipts or photos. This version has no shared lists, conversations or sync with iPhone.</p>
+  <p>The Android app has no account or sign-in. The developer runs no server for it and has no access to your lists, receipts or photos. Versions with link sharing can edit a list together with another phone (section 25).</p>
   <ul>
     <li><strong>Shopping reminders:</strong> if you set a list reminder, your phone stores its time and displays the list name in a notification according to your Android settings. You can cancel the reminder from the list menu.</li>
     <li><strong>On-device data:</strong> lists, items, categories, events and the participants you type in, receipts, settlements and settings are stored on your phone. Uninstalling removes them. If Android backup is on, the system may store app data in your Google account.</li>
@@ -753,6 +758,11 @@
     <li><strong>Purchases and rating:</strong> subscriptions and the rating prompt are handled by Google Play under its own terms. The app only reads whether Plus is active.</li>
     <li><strong>Google Play testing and statistics:</strong> if you are a tester, the developer adds your Google account e-mail address to the tester list and can read your feedback. Google Play also shows the developer aggregated crash data from people who agreed in Android to share diagnostics. The basis is the developer's legitimate interest in testing and fixing the app (Art. 6(1)(f) GDPR). You can leave testing at any time, and the address is removed from the list on request and at the latest when testing ends. Your rights are described in section 19.</li>
   </ul>
+
+  <h2 id="link-en">25. Lists shared by link (iPhone and Android)</h2>
+  <p>In versions supporting this feature you can create a shared list or join by invitation. Anyone with the full link can read and edit the list and forward the invitation. Your phone encrypts the title, product names, quantities and checked items before upload. The invitation includes the decryption key. Share it only with intended participants.</p>
+  <p>To deliver the changes you request, Cloudflare processes encrypted changes, list and operation identifiers, their order and activity times. It processes your IP address when you connect. When notifications are enabled, the service also stores an installation identifier and a delivery token. Apple (APNs) or Google (Firebase Cloud Messaging) receives the token and list identifier to deliver a notification. Its payload does not include list or product names.</p>
+  <p>This data is used to provide the shared-list service you request. The list, change history and associated tokens are removed from the sync database when the shared list is deleted or by periodic cleanup after 365 days of inactivity. Other participants may retain copies they have downloaded. You can turn notifications off in your device settings. Contact <a href="mailto:hello@basketplus.app">hello@basketplus.app</a> about your data; please omit the full invitation and its key.</p>
   </div>
 </main>
 </body>
