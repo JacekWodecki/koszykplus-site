@@ -30,7 +30,7 @@
     <li>Twórca aplikacji <strong>nie ma własnego serwera ani konta użytkownika</strong> i nie ma dostępu do Twoich list zakupów, paragonów, rozmów ani plików.</li>
     <li>Basket+ <strong>nie ma konta ani logowania</strong> (także przez Apple). Aplikacja działa bez zakładania konta.</li>
     <li>Dane aplikacji są przechowywane na Twoim urządzeniu, a jeśli jesteś zalogowany(-a) do iCloud — także w <strong>Twoim</strong> koncie iCloud (CloudKit), zarządzanym przez Apple. Wspólne listy widzą osoby, które do nich zaprosisz.</li>
-    <li>W wersji <strong>Plus</strong> aplikacja nie zawiera reklam. W wersji <strong>Free</strong> na iPhonie i iPadzie wyświetla reklamy Google AdMob — za Twoją zgodą w EOG, Wielkiej Brytanii i Szwajcarii; możesz też zobaczyć systemową prośbę o zgodę na śledzenie (ATT). Aplikacja żąda reklam w trybie niespersonalizowanym (punkt 12).</li>
+    <li>W wersji <strong>Plus</strong> aplikacja nie zawiera reklam. W wersji <strong>Free</strong> na iPhonie i iPadzie wyświetla reklamy Google AdMob — za Twoją zgodą w EOG, Wielkiej Brytanii i Szwajcarii; możesz też zobaczyć systemową prośbę o zgodę na śledzenie (ATT). Sposób doboru reklam opisuje punkt 12.</li>
     <li>Twórca przetwarza Twoje dane osobowe jako administrator tylko wtedy, gdy sam(a) się z nim skontaktujesz albo bierzesz udział w testach TestFlight (punkty 14 i 15), oraz w ograniczonym zakresie przy odwiedzaniu tej strony (punkt 23).</li>
   </ul>
 
@@ -251,18 +251,12 @@
   wymaga tego Twój region). W wersji <strong>Free</strong> aplikacja może dodatkowo poprosić o
   systemową zgodę na śledzenie między aplikacjami (<strong>App Tracking
   Transparency</strong>); zgodę możesz zmienić w Ustawieniach systemu → Prywatność i ochrona → Śledzenie.</p>
-  <p><strong>Reklamy niespersonalizowane.</strong> Przed pierwszym żądaniem reklamy aplikacja ustawia w Google Mobile Ads SDK
-  tryb niespersonalizowany (ustawienie „publisher privacy personalization” na „wyłączone”) i wyłącza identyfikator
-  pierwszej strony wydawcy. Według dokumentacji Google takie żądania są obsługiwane bez personalizacji także wtedy,
-  gdy w formularzu UMP wyrazisz zgodę na personalizację. Zgodnie z dokumentacją Google reklamy niespersonalizowane
-  nadal mogą korzystać z plików cookie lub mobilnych identyfikatorów reklamowych do ograniczania powtarzalności reklam
-  (frequency capping) i zbiorczych raportów reklamowych; mogą też być dobierane kontekstowo.</p>
+  <p><strong>Personalizacja reklam.</strong> W wersjach obsługujących personalizację Google może personalizować reklamy po zgodzie na ten cel i przetwarzanie danych przez Google w formularzu UMP. Na iOS wymagane jest także zezwolenie Apple na śledzenie. Przy braku tych zgód personalizacja jest wyłączona. Wcześniejsze wersje aplikacji wyłączają ją dla wszystkich. Reklamy niespersonalizowane mogą wykorzystywać identyfikatory do pomiaru i ograniczania powtórzeń.</p>
   <p><strong>Jakie dane mogą trafić do Google.</strong> Zgodnie z dokumentacją i manifestem prywatności Google Mobile Ads SDK
   w związku z żądaniem i wyświetleniem reklamy Google może przetwarzać m.in.: adres IP (na jego podstawie przybliżoną lokalizację),
   informacje o urządzeniu i systemie, dane o wyświetlonych reklamach i interakcjach z nimi, dane diagnostyczne i wydajnościowe oraz
   identyfikator urządzenia. <strong>Identyfikator reklamowy (IDFA)</strong> jest dostępny dla SDK tylko wtedy, gdy zgodzisz
-  się na śledzenie w oknie ATT; Google może go użyć do pomiaru skuteczności reklam, ograniczania ich powtarzalności i celów analitycznych SDK, nie do personalizacji
-  reklam w Basket+. Przy odmowie lub braku zgody IDFA nie jest udostępniany, a reklamy opierają się na danych samego żądania
+  się na śledzenie w oknie ATT; Google może go użyć do pomiaru skuteczności reklam, ograniczania ich powtarzalności i celów analitycznych SDK oraz, za odrębną zgodą opisaną powyżej, do personalizacji reklam. Przy odmowie lub braku zgody IDFA nie jest udostępniany, a reklamy opierają się na danych samego żądania
   (m.in. przybliżonej lokalizacji z adresu IP, typie urządzenia, wersji systemu i identyfikatorze instalacji SDK).</p>
   <p>Dane te Google przetwarza jako niezależny administrator, na zasadach swojej
   <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">polityki prywatności</a>
@@ -414,7 +408,7 @@
   <p>Aplikacja na Androida nie ma konta ani logowania. Twórca nie prowadzi dla niej serwera i nie ma dostępu do Twoich list, paragonów ani zdjęć. Ta wersja nie ma wspólnych list, rozmów ani synchronizacji z iPhonem.</p>
   <ul>
     <li><strong>Dane na urządzeniu:</strong> listy, produkty, kategorie, wydarzenia i wpisane uczestnictwo, paragony, rozliczenia i ustawienia są zapisane w telefonie. Odinstalowanie aplikacji usuwa je. Jeśli masz włączoną kopię zapasową Androida, system może zapisać dane aplikacji na Twoim koncie Google.</li>
-    <li><strong>Reklamy (wersja bez Plus):</strong> Google AdMob, w trybie niespersonalizowanym; w EOG, Wielkiej Brytanii i Szwajcarii o zgodę pyta formularz Google UMP. Google może przetwarzać adres IP (przybliżona lokalizacja), identyfikatory urządzenia i reklamowe, interakcje z reklamami i dane diagnostyczne. Zgodę zmienisz w Ustawieniach aplikacji. Możesz też obejrzeć reklamę z nagrodą, żeby włączyć Plus na 24 godziny; licznik limitów jest zapisany w telefonie.</li>
+    <li><strong>Reklamy (wersja bez Plus):</strong> Google AdMob, z personalizacją tylko po zgodzie opisanej w punkcie 12; w EOG, Wielkiej Brytanii i Szwajcarii o zgodę pyta formularz Google UMP. Google może przetwarzać adres IP (przybliżona lokalizacja), identyfikatory urządzenia i reklamowe, interakcje z reklamami i dane diagnostyczne. Zgodę zmienisz w Ustawieniach aplikacji. Możesz też obejrzeć reklamę z nagrodą, żeby włączyć Plus na 24 godziny; licznik limitów jest zapisany w telefonie.</li>
     <li><strong>Skanowanie paragonów:</strong> skaner dokumentów i rozpoznawanie tekstu Google ML Kit działają na urządzeniu; obrazy nie są wysyłane do twórcy. ML Kit może wysyłać do Google dane diagnostyczne o działaniu biblioteki.</li>
     <li><strong>Dyktowanie:</strong> korzysta z usługi rozpoznawania mowy zainstalowanej w telefonie (zwykle Google), która może przetwarzać nagranie na własnych zasadach. Mikrofon działa tylko po Twoim stuknięciu i zgodzie.</li>
     <li><strong>Import przepisów:</strong> gdy udostępnisz link, telefon pobiera tę stronę bezpośrednio z serwisu, który widzi wtedy Twój adres IP.</li>
@@ -440,7 +434,7 @@
     <li>The developer <strong>has no server of its own and no user accounts</strong> and has no access to your shopping lists, receipts, conversations or files.</li>
     <li>Basket+ <strong>has no account or sign-in</strong> (including Sign in with Apple). The app works without creating an account.</li>
     <li>App data is stored on your device and, if you are signed in to iCloud, also in <strong>your</strong> iCloud account (CloudKit), operated by Apple. Shared lists are visible to the people you invite.</li>
-    <li>The <strong>Plus</strong> tier contains no ads. The <strong>Free</strong> tier on iPhone and iPad shows Google AdMob ads — with your consent in the EEA, UK and Switzerland; you may also see the system App Tracking Transparency (ATT) prompt. The app requests ads in non-personalised mode (section 12).</li>
+    <li>The <strong>Plus</strong> tier contains no ads. The <strong>Free</strong> tier on iPhone and iPad shows Google AdMob ads — with your consent in the EEA, UK and Switzerland; you may also see the system App Tracking Transparency (ATT) prompt. Section 12 explains how ads are selected.</li>
     <li>The developer processes your personal data as a controller only when you contact the developer or take part in TestFlight testing (sections 14 and 15), and to a limited extent when you visit this website (section 23).</li>
   </ul>
 
@@ -615,15 +609,12 @@
   change the decision at any time in Settings → “Ad privacy options” (visible only where your region requires it). In the <strong>Free</strong> tier the
   app may additionally ask for the system permission to track across apps (<strong>App Tracking Transparency</strong>); you can change that
   in system Settings → Privacy &amp; Security → Tracking.</p>
-  <p><strong>Non-personalised ads.</strong> Before the first ad request the app sets the Google Mobile Ads SDK to non-personalised mode (the
-  “publisher privacy personalization” setting is set to “disabled”) and disables the publisher first-party identifier. According to Google's
-  documentation such requests are served without personalisation even if you agree to personalisation in the UMP form. According to Google's documentation, non-personalised ads may
-  still use cookies or mobile advertising identifiers for frequency capping and aggregated ad reporting; they may also be selected contextually.</p>
+  <p><strong>Ad personalisation.</strong> In versions supporting personalisation, Google may personalise ads after you consent to this purpose and to processing by Google in the UMP form. On iOS this also requires permission for tracking through Apple’s ATT prompt. Without these permissions personalisation is disabled. Earlier versions disable it for everyone. Non-personalised ads may use identifiers for measurement and frequency capping.</p>
   <p><strong>What data may go to Google.</strong> According to Google's documentation and the privacy manifest of the Google Mobile Ads SDK, in
   connection with an ad request and display Google may process, among other things: the IP address (from which approximate location is derived),
   device and system information, data about ads shown and interactions with them, diagnostic and performance data, and a device identifier.
   The <strong>advertising identifier (IDFA)</strong> is available to the SDK only if you agree to tracking in the ATT prompt; Google may use it to measure
-  ad effectiveness, limit how often ads repeat and for the SDK's analytics purposes, not to personalise ads in Basket+. If you decline or do not respond, the IDFA is not
+  ad effectiveness, limit how often ads repeat and for the SDK's analytics purposes and, with the separate consent described above, to personalise ads. If you decline or do not respond, the IDFA is not
   provided and ads rely only on data of the request itself (including approximate location from the IP address, device type, system version and the
   SDK installation identifier).</p>
   <p>Google processes this data as an independent controller under its
@@ -753,7 +744,7 @@
   <p>The Android app has no account or sign-in. The developer runs no server for it and has no access to your lists, receipts or photos. This version has no shared lists, conversations or sync with iPhone.</p>
   <ul>
     <li><strong>On-device data:</strong> lists, items, categories, events and the participants you type in, receipts, settlements and settings are stored on your phone. Uninstalling removes them. If Android backup is on, the system may store app data in your Google account.</li>
-    <li><strong>Ads (without Plus):</strong> Google AdMob in non-personalised mode; in the EEA, the UK and Switzerland consent is collected by the Google UMP form. Google may process your IP address (approximate location), device and advertising identifiers, ad interactions and diagnostics. You can change your consent in the app settings. You can also watch a rewarded ad to turn on Plus for 24 hours; the limit counter is stored on your phone.</li>
+    <li><strong>Ads (without Plus):</strong> Google AdMob with personalisation only after the consent described in section 12; in the EEA, the UK and Switzerland consent is collected by the Google UMP form. Google may process your IP address (approximate location), device and advertising identifiers, ad interactions and diagnostics. You can change your consent in the app settings. You can also watch a rewarded ad to turn on Plus for 24 hours; the limit counter is stored on your phone.</li>
     <li><strong>Receipt scanning:</strong> the Google ML Kit document scanner and text recognition run on the device; images are not sent to the developer. ML Kit may send diagnostics about the library to Google.</li>
     <li><strong>Dictation:</strong> uses the speech recognition service on your phone (usually Google), which may process audio under its own terms. The microphone is used only after you tap it and allow it.</li>
     <li><strong>Recipe import:</strong> when you share a link, your phone downloads that page directly from the site, which then sees your IP address.</li>
