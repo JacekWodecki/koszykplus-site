@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["XSW483RFU3.com.jacekwodecki.koszykplus", "XSW483RFU3.com.jacekwodecki.koszykplus.dev"],
+      "components": [{ "/": "/join/" }]
+    }]
+  }
+}

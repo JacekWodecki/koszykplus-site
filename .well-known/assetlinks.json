@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jacekwodecki.koszykplus",
+      "sha256_cert_fingerprints": [
+        "D2:45:B2:1C:D3:B5:8D:0E:02:5E:AE:1C:68:0D:C3:CE:63:18:A8:D0:ED:12:97:44:C1:92:40:5E:54:80:A3:BD"
+      ]
+    }
+  }
+]
